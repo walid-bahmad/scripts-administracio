@@ -1,5 +1,5 @@
 #!/bin/bash
-echo "=== INFORMACIÓ DE LA MÀQUINA ==="
+echo "=== WALDUS OCTUS SERATUM ==="
 hostname
 uname -a
 echo "=== ÚS DE DISC DE LA PARTICIÓ ==="
