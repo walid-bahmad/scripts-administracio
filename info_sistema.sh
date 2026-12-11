@@ -1,5 +1,6 @@
 #!/bin/bash
 echo "=== WALDUS OCTUS SERATUM ==="
+echo "=== DAVID BISBAL ES TOP==="
 hostname
 uname -a
 echo "=== ÚS DE DISC DE LA PARTICIÓ ==="
