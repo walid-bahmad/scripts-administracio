@@ -1,5 +1,5 @@
 #!/bin/bash
-echo "=== WALDUS OCTUS SERATUM ==="
+echo "=== TEDDY KNIGHT ==="
 echo "=== DAVID BISBAL ES TOP==="
 hostname
 uname -a
